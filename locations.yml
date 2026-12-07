@@ -1,5 +1,13 @@
 defaultStorageMapping: TARGET
 fileVersion: 1
 locations:
+  - DM_DIM
+  - DM_LND
+  - DM_ODS
+  - DM_STG
+  - DV_HUB
+  - DV_LND
+  - DV_SAT
+  - DV_STG
   - SRC
   - TARGET
